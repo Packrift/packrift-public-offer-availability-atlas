@@ -1,0 +1,46 @@
+{
+  "built_at": "2026-06-04T01:48:19Z",
+  "copied_extension_counts": {
+    ".cff": 1,
+    ".csv": 1,
+    ".html": 4917,
+    ".json": 10,
+    ".jsonl": 1,
+    ".jsonld": 1,
+    ".svg": 1,
+    ".txt": 3,
+    ".xml": 1
+  },
+  "copied_file_count": 4936,
+  "destination_label": "current-public-offer-availability-atlas-github-source-2026-06-04-0148-utc",
+  "excluded_dirs": [
+    ".git",
+    ".vercel",
+    "__pycache__"
+  ],
+  "excluded_exact": [
+    ".gitignore",
+    ".vercelignore",
+    "STATUS-2026-06-01-0758-EDT.md",
+    "build_public_offer_availability_atlas.py",
+    "checksums.sha256",
+    "data/local-qa.json",
+    "offer-agentmanifest-resubmit-2026-06-01.json",
+    "offer-directory-submissions-2026-06-01.json",
+    "offer-indexnow-submit-2026-06-01.json",
+    "offer-live-public-verification-2026-06-01.json",
+    "offer-technical-profile-probes-2026-06-01.json",
+    "offer-wayback-save-verify-2026-06-01.json",
+    "submit_offer_directories.py",
+    "vercel.json"
+  ],
+  "excluded_prefixes": [
+    "STATUS-",
+    "github-public-readbacks-",
+    "package-validation-",
+    "package-build-summary",
+    "swh-"
+  ],
+  "skipped_file_count": 17,
+  "source_label": "already-live Packrift Public Offer Availability Atlas static output"
+}

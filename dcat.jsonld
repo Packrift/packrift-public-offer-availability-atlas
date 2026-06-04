@@ -1,0 +1,8 @@
+{
+  "@context": "https://www.w3.org/ns/dcat.jsonld",
+  "@type": "dcat:Dataset",
+  "description": "Public Packrift offer availability reference for catalog-approved packaging SKUs, including public offer IDs, inventory bands, availability status, price bands, and product-family browse pages for agent and buyer discovery.",
+  "landingPage": "https://packrift-public-offer-availability-atlas.vercel.app",
+  "modified": "2026-06-01T11:50:20Z",
+  "title": "Packrift Public Offer Availability Atlas"
+}

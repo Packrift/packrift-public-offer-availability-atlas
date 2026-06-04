@@ -1,0 +1,20 @@
+{
+  "availability_count": 1,
+  "dimension_status_count": 4,
+  "family_count": 13,
+  "generated_at": "2026-06-01T11:50:20Z",
+  "inventory_band_count": 3,
+  "merchant_status_count": 2,
+  "price_band_count": 6,
+  "product_type_count": 24,
+  "quality_boundaries": [
+    "No supplier cost, margin, customer, cart, order, freight quote, or private feed data.",
+    "Public prices and inventory are source snapshots, not checkout commitments.",
+    "Only AI_APPROVE and IN_STOCK public catalog graph rows are included."
+  ],
+  "site": "https://packrift-public-offer-availability-atlas.vercel.app",
+  "sitemap_url_count": 4923,
+  "sku_count": 4854,
+  "source_file_name": "product_spec_graph_current.csv",
+  "source_label": "Packrift public catalog product graph snapshot"
+}

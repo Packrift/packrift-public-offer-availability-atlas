@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+.vercel/
+vercel.json
+STATUS-*.md
+github-public-readbacks-*.json
+package-validation-*.json
+swh-*.json
+swh-*.txt

@@ -1,0 +1,52 @@
+# Packrift Public Offer Availability Atlas
+
+> Public Packrift offer availability reference for catalog-approved packaging SKUs, including public offer IDs, inventory bands, availability status, price bands, and product-family browse pages for agent and buyer discovery.
+
+Site: https://packrift-public-offer-availability-atlas.vercel.app
+Generated: 2026-06-01T11:50:20Z
+Source: Packrift public catalog product graph snapshot
+
+## Public files
+- Sitemap: https://packrift-public-offer-availability-atlas.vercel.app/sitemap.xml
+- Robots: https://packrift-public-offer-availability-atlas.vercel.app/robots.txt
+- JSON: https://packrift-public-offer-availability-atlas.vercel.app/data/offer-availability.json
+- JSONL: https://packrift-public-offer-availability-atlas.vercel.app/data/offer-availability.jsonl
+- CSV: https://packrift-public-offer-availability-atlas.vercel.app/data/offer-availability.csv
+- Stats: https://packrift-public-offer-availability-atlas.vercel.app/data/stats.json
+- OpenAPI: https://packrift-public-offer-availability-atlas.vercel.app/openapi.json
+- Agent Manifest: https://packrift-public-offer-availability-atlas.vercel.app/agent-manifest.json
+
+## Sample public offers
+- BINB212: 12x2x4.5 White Corrugated Stackable Bin Boxes - Space-Saving Parts Storage, 50-Pack - https://packrift.com/products/12x2x4-5-white-corrugated-stackable-bin-boxes-space-saving-parts-storage-50-pack
+- BINB412: 12x4x4.5" ECT-32-B Corrugated Stackable Bin Boxes - 50 Pack - https://packrift.com/products/12x4x4-5-ect-32-b-corrugated-stackable-bin-boxes-50-pack
+- BINB418: 4x18x4.5" Stackable Bin Boxes, ECT-32-B Corrugated, 50-Pack - https://packrift.com/products/4x18x4-5-stackable-bin-boxes-ect-32-b-corrugated-50-pack
+- BINB612: 6x12x4.5" Stackable Corrugated Bin Boxes - Parts Organization, 50-Pack - https://packrift.com/products/6x12x4-5-stackable-corrugated-bin-boxes-parts-organization-50-pack
+- BINB712: 7x12x4.5" White Corrugated Stackable Bin Boxes - Parts Organization, 50-Pack - https://packrift.com/products/7x12x4-5-white-corrugated-stackable-bin-boxes-parts-organization-50-pack
+- BINB718: 7x18x4.5" Stackable Bin Boxes ECT-32-B Corrugated - 50 Pack - https://packrift.com/products/7x18x4-5-stackable-bin-boxes-ect-32-b-corrugated-50-pack
+- BINB812: 8x12x4.5" White Corrugated Stackable Bin Boxes - Parts Organization, Bundle of 50 - https://packrift.com/products/8x12x4-5-white-corrugated-stackable-bin-boxes-parts-organization-bundle-of-50
+- BINB912: 9x12x4.5" White Corrugated Stackable Bin Boxes - Organize Parts Efficiently, 50-Pack - https://packrift.com/products/9x12x4-5-white-corrugated-stackable-bin-boxes-organize-parts-efficiently-50-pack
+- BINBIN29: 9x2x4.5" White Corrugated Bin Boxes - ECT-32-B, 25-Pack - https://packrift.com/products/9x2x4-5-white-corrugated-bin-boxes-ect-32-b-25-pack
+- BINBIN29K: 9x2x4.5" Kraft Corrugated Bin Boxes - 25 Pack Parts Storage - https://packrift.com/products/9x2x4-5-kraft-corrugated-bin-boxes-25-pack-parts-storage
+- BINBIN49: 9x4x4.5" White Corrugated Bin Boxes - Easy Assembly, Bundle of 50 - https://packrift.com/products/9x4x4-5-white-corrugated-bin-boxes-easy-assembly-bundle-of-50
+- BINBIN69: 6x9x4.5" ECT-32-B White Corrugated Bin Boxes - 25 Pack - https://packrift.com/products/6x9x4-5-ect-32-b-white-corrugated-bin-boxes-25-pack
+- BINBIN69K: 6x9x4.5" Kraft Corrugated Bin Boxes ECT-32 - 25 Pack - https://packrift.com/products/6x9x4-5-kraft-corrugated-bin-boxes-ect-32-25-pack
+- BINBIN89: 9x8x4.5" White Corrugated Bin Boxes - ECT-32-B, 50-Pack - https://packrift.com/products/9x8x4-5-white-corrugated-bin-boxes-ect-32-b-50-pack
+- BINBWZ218: 18x2x4.5" White Corrugated Bin Boxes - ECT-32-B, Bundle of 50 - https://packrift.com/products/18x2x4-5-white-corrugated-bin-boxes-ect-32-b-bundle-of-50
+- BINBWZ218K: 18" x 2" x 4.5" Kraft Corrugated Bin Boxes - Fast Assembly, 50-Pack - https://packrift.com/products/18-x-2-x-4-5-kraft-corrugated-bin-boxes-fast-assembly-50-pack
+- BINBWZ318: 18" x 3" x 4.5" White Corrugated Bin Boxes - Parts Organization, 25-Pack - https://packrift.com/products/18-x-3-x-4-5-white-corrugated-bin-boxes-parts-organization-25-pack
+- BINBWZ418: 4x18x4.5" White Corrugated Bin Boxes - ECT-32-B, Bundle of 50 - https://packrift.com/products/4x18x4-5-white-corrugated-bin-boxes-ect-32-b-bundle-of-50
+- BINBWZ418K: 4x18x4.5" Kraft Corrugated Bin Boxes - Easy Assembly, 50-Pack - https://packrift.com/products/4x18x4-5-kraft-corrugated-bin-boxes-easy-assembly-50-pack
+- BINBWZ518: 5x18x4.5" White Corrugated Bin Boxes - ECT-32-B, Bundle of 50 - https://packrift.com/products/5x18x4-5-white-corrugated-bin-boxes-ect-32-b-bundle-of-50
+- BINBWZ818K: 8x18x4.5" ECT-32 Kraft Bin Boxes - Open Top Parts Storage, 50-Pack - https://packrift.com/products/8x18x4-5-ect-32-kraft-bin-boxes-open-top-parts-storage-50-pack
+- BINC110: 7 3/8x4 1/8x3" Black Conductive Plastic Bins - ESD Protection, Case of 24 - https://packrift.com/products/7-3-8x4-1-8x3-black-conductive-plastic-bins-esd-protection-case-of-24
+- BINC111: 10 7/8x5 1/2x5" Black Conductive Plastic Bins - ESD Protection, Case of 12 - https://packrift.com/products/10-7-8x5-1-2x5-black-conductive-plastic-bins-esd-protection-case-of-12
+- BINC113: 18x16.5x11 Black Conductive Plastic Bin Boxes - ESD Protection, Case of 3 - https://packrift.com/products/18x16-5x11-black-conductive-plastic-bin-boxes-esd-protection-case-of-3
+- BINC313B: 3.25" x 1.75" x 3" Blue Plastic Bin Cups - Case of 48 - https://packrift.com/products/3-25-x-1-75-x-3-blue-plastic-bin-cups-case-of-48
+- BINC313Y: 3.25x1.75x3" Yellow Plastic Bin Cups - 48/Case Organizer - https://packrift.com/products/3-25x1-75x3-yellow-plastic-bin-cups-48-case-organizer
+- BINC523Y: 5 1/8" x 2 3/4" x 3" Yellow Plastic Bin Cups - 48 Pack - https://packrift.com/products/5-1-8-x-2-3-4-x-3-yellow-plastic-bin-cups-48-pack
+- BINEB123: 12x3x4.5" White Corrugated Bin Boxes - Easy Assembly, Bundle of 50 - https://packrift.com/products/12x3x4-5-white-corrugated-bin-boxes-easy-assembly-bundle-of-50
+- BINEB123K: 12x3x4.5" Kraft Corrugated Bin Boxes - ECT-32 Parts Storage, 50-Pack - https://packrift.com/products/12x3x4-5-kraft-corrugated-bin-boxes-ect-32-parts-storage-50-pack
+- BINEB1810: 18x10x4.5" White Corrugated Bin Boxes - ECT-32-B, 25 Pack - https://packrift.com/products/18x10x4-5-white-corrugated-bin-boxes-ect-32-b-25-pack
+
+## Boundary
+This public reference excludes supplier cost, margin, customer records, cart data, order history, private feed exports, freight quotes, and checkout promises. Packrift.com product pages and checkout remain the buying source of truth.

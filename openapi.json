@@ -1,0 +1,45 @@
+{
+  "info": {
+    "description": "Public Packrift offer availability reference for catalog-approved packaging SKUs, including public offer IDs, inventory bands, availability status, price bands, and product-family browse pages for agent and buyer discovery.",
+    "title": "Packrift Public Offer Availability Atlas",
+    "version": "1.0.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/data/offer-availability.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "JSON rows"
+          }
+        },
+        "summary": "Download public offer availability rows"
+      }
+    },
+    "/data/stats.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Stats JSON"
+          }
+        },
+        "summary": "Download build statistics"
+      }
+    },
+    "/sitemap.xml": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Sitemap XML"
+          }
+        },
+        "summary": "Download sitemap"
+      }
+    }
+  },
+  "servers": [
+    {
+      "url": "https://packrift-public-offer-availability-atlas.vercel.app"
+    }
+  ]
+}

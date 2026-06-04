@@ -1,0 +1,17 @@
+{
+  "api": {
+    "type": "openapi",
+    "url": "https://packrift-public-offer-availability-atlas.vercel.app/openapi.json"
+  },
+  "auth": {
+    "type": "none"
+  },
+  "contact_email": "support@packrift.com",
+  "description_for_human": "Public Packrift offer availability reference for catalog-approved packaging SKUs, including public offer IDs, inventory bands, availability status, price bands, and product-family browse pages for agent and buyer discovery.",
+  "description_for_model": "Public Packrift offer availability reference for catalog-approved packaging SKUs, including public offer IDs, inventory bands, availability status, price bands, and product-family browse pages for agent and buyer discovery.",
+  "legal_info_url": "https://packrift.com/policies/terms-of-service",
+  "logo_url": "https://packrift-public-offer-availability-atlas.vercel.app/icon.svg",
+  "name_for_human": "Packrift Public Offer Availability Atlas",
+  "name_for_model": "packrift_public_offer_availability_atlas",
+  "schema_version": "v1"
+}

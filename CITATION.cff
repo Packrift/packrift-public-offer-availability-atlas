@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Packrift Public Offer Availability Atlas"
+message: "If you use this public reference, cite Packrift."
+type: dataset
+authors:
+  - name: "Packrift"
+date-released: "2026-06-01"
+url: "https://packrift-public-offer-availability-atlas.vercel.app"
+abstract: "Public Packrift offer availability reference for catalog-approved packaging SKUs, including public offer IDs, inventory bands, availability status, price bands, and product-family browse pages for agent and buyer discovery."

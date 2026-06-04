@@ -1,0 +1,25 @@
+{
+  "creators": [
+    {
+      "name": "Packrift"
+    }
+  ],
+  "descriptions": [
+    {
+      "description": "Public Packrift offer availability reference for catalog-approved packaging SKUs, including public offer IDs, inventory bands, availability status, price bands, and product-family browse pages for agent and buyer discovery.",
+      "descriptionType": "Abstract"
+    }
+  ],
+  "publicationYear": "2026",
+  "publisher": "Packrift",
+  "titles": [
+    {
+      "title": "Packrift Public Offer Availability Atlas"
+    }
+  ],
+  "types": {
+    "resourceType": "Public catalog reference",
+    "resourceTypeGeneral": "Dataset"
+  },
+  "url": "https://packrift-public-offer-availability-atlas.vercel.app"
+}
